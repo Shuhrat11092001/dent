@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dent-Implant Corp — Профессиональные решения в имплантации</title>
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Подключение Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            600: '#1d4ed8', // Corporate Blue
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a', // Deep Navy
+                        },
+                        neutral: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            800: '#1e293b',
+                            950: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white font-sans text-neutral-800 antialiased">
+
+    <!-- НАВИГАЦИЯ -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-neutral-200">
+        <div class="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32">
+            <div class="flex items-center justify-between h-16">
+                <!-- Логотип -->
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-900 text-white p-1.5 rounded-md">
+                        <i data-lucide="building-2" class="w-5 h-5"></i>
+                    </div>
+                    <span class="text-xl font-bold tracking-tight text-neutral-950 uppercase">Dent<span class="text-brand-600">Implant</span> <span class="text-xs text-neutral-400 font-normal">Corp</span></span>
+                </div>
+                <!-- Меню -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-xs uppercase tracking-wider font-semibold text-neutral-800 hover:text-brand-600 transition">О нас</a>
+                    <a href="#catalog" class="text-xs uppercase tracking-wider font-semibold text-neutral-800 hover:text-brand-600 transition">Каталог</a>
+                    <a href="#product-example" class="text-xs uppercase tracking-wider font-semibold text-neutral-800 hover:text-brand-600 transition">Конструкция</a>
+                    <a href="#comparison" class="text-xs uppercase tracking-wider font-semibold text-neutral-800 hover:text-brand-600 transition">Сравнение</a>
+                    <a href="#standards" class="text-xs uppercase tracking-wider font-semibold text-neutral-800 hover:text-brand-600 transition">Стандарты</a>
+                    <a href="#testimonials" class="text-xs uppercase tracking-wider font-semibold text-neutral-800 hover:text-brand-600 transition">Репутация</a>
+                </nav>
+                <!-- Кнопка -->
+                <div class="hidden sm:block">
+                    <a href="#contact" class="bg-brand-900 hover:bg-brand-800 text-white px-5 py-2 rounded text-xs uppercase tracking-wider font-bold transition duration-150">
+                        Оставить запрос
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ИММЕРСИВНЫЙ ПЕРВЫЙ ЭКРАН С ФОНОВЫМ ВИДЕО -->
+    <section class="relative min-h-screen flex flex-col justify-between pt-16 overflow-hidden">
+        
+        <!-- Фоновое видео (занимает 100% пространства) -->
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="https://drive.google.com/file/d/1EIDZ0P1zjgHaIJc7ZbHoYNZh8ySlox1n/view?usp=sharing" type="video/mp4">
+        </video>
+
+        <!-- Кинематографический градиент (виньетка) для сохранения акцента на видео в центре -->
+        <div class="absolute inset-0 bg-neutral-950/20 bg-gradient-to-t from-neutral-950/90 via-transparent to-neutral-950/60 z-10"></div>
+
+        <!-- Контент (Центрированный, минималистичный, парящий поверх видео) -->
+        <div class="relative w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32 py-12 z-20 text-white flex flex-col items-center justify-center flex-grow text-center max-w-5xl mx-auto">
+            
+            <span class="inline-flex items-center gap-1.5 py-1 px-3 border border-white/20 text-[10px] font-bold uppercase tracking-widest text-slate-200 bg-neutral-950/40 backdrop-blur-md rounded-full mb-8">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-brand-500"></i> Международный стандарт дистрибуции
+            </span>
+            
+            <h1 class="text-4xl sm:text-6xl xl:text-7xl font-extrabold tracking-tight text-white uppercase leading-none drop-shadow-md mb-6">
+                Дентальные <span class="text-brand-500">Системы</span>
+            </h1>
+            
+            <p class="text-xs sm:text-base text-slate-200 max-w-xl leading-relaxed drop-shadow-sm font-medium mb-10">
+                Поставка оригинальных имплантационных решений ведущих мировых концернов напрямую для сертифицированных клиник и практикующих хирургов.
+            </p>
+            
+            <!-- Парящие кнопки с эффектом размытия -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto">
+                <a href="#about" class="inline-flex items-center justify-center px-6 py-3.5 rounded bg-brand-600 hover:bg-brand-700 text-white text-xs uppercase tracking-wider font-bold transition duration-150 gap-2 shadow-lg shadow-brand-600/20">
+                    <span>Подробнее</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+                <a href="#catalog" class="inline-flex items-center justify-center px-8 py-3.5 rounded bg-neutral-950/40 hover:bg-neutral-950/60 border border-white/20 text-white text-xs uppercase tracking-wider font-bold transition duration-150 gap-2 backdrop-blur-md">
+                    <span>Каталог систем</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Анимированный указатель прокрутки внизу экрана -->
+        <div class="relative z-20 flex flex-col items-center justify-end pb-8 animate-bounce cursor-pointer">
+            <a href="#about" class="flex flex-col items-center">
+                <span class="text-[9px] uppercase tracking-widest text-slate-300 font-bold mb-1.5">Листать дальше</span>
+                <i data-lucide="chevron-down" class="w-5 h-5 text-white"></i>
+            </a>
+        </div>
+    </section>
+
+        <!-- КАТАЛОГ СИСТЕМ (2 РЯДА ПО 4 СТОЛБЦА НА ДЕСКТОПЕ) -->
+    <section id="catalog" class="py-20 bg-white border-b border-neutral-200">
+        <div class="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-neutral-200 pb-8">
+                <div class="space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Продуктовый портфель</span>
+                    <h2 class="text-3xl font-extrabold text-neutral-950 uppercase tracking-tight">Номенклатура имплантов</h2>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <p class="text-sm text-slate-500">Систематизированный перечень материалов, доступных для клинического применения (8 систем, сетка 2х4).</p>
+                </div>
+            </div>
+
+            <!-- Сетка: 1 колонка на моб, 2 на планшетах, 3 на средних экранах, ровно 4 на десктопах -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                
+                <!-- Карточка 1 -->
+                <div class="border border-neutral-200 bg-white hover:border-brand-600 transition-colors duration-150 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <div class="h-44 overflow-hidden relative border-b border-neutral-200">
+                            <img src="https://images.unsplash.com/photo-1579684389782-64d84b5e901a?auto=format&fit=crop&w=600&q=80" alt="Osstem TS III" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-neutral-950 text-white text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded">Корея</span>
+                        </div>
+                        <div class="p-5 space-y-4">
+                            <div class="space-y-1">
+                                <h3 class="text-base font-bold text-neutral-950">Osstem TS III</h3>
+                                <span class="text-[10px] font-semibold text-slate-400 block">Сегмент: Стандарт</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed min-h-[60px]">Двухэтапный протокол. Отличается высокой первичной стабильностью.</p>
+                            
+                            <div class="space-y-1.5 pt-3 border-t border-neutral-100 text-[11px]">
+                                <div class="flex justify-between"><span class="text-slate-400">Материал:</span><span class="font-medium text-neutral-950">Pure Ti (Gr. 4)</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Соединение:</span><span class="font-medium text-neutral-950">Internal Hex</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Приживаемость:</span><span class="font-bold text-emerald-600">98.8%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <div class="border-t border-neutral-100 pt-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-[9px] text-slate-400 block uppercase tracking-wider">Цена за ед.</span>
+                                <span class="text-base font-bold text-neutral-950">от 24 500 ₽</span>
+                            </div>
+                            <a href="#contact" class="px-3 py-1.5 bg-brand-900 hover:bg-brand-800 text-white text-[10px] uppercase tracking-wider font-bold rounded transition">Запрос</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="border border-neutral-200 bg-white hover:border-brand-600 transition-colors duration-150 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <div class="h-44 overflow-hidden relative border-b border-neutral-200">
+                            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=600&q=80" alt="Dentium SuperLine" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-neutral-950 text-white text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded">Корея</span>
+                        </div>
+                        <div class="p-5 space-y-4">
+                            <div class="space-y-1">
+                                <h3 class="text-base font-bold text-neutral-950">Dentium SuperLine</h3>
+                                <span class="text-[10px] font-semibold text-slate-400 block">Сегмент: Оптимальный</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed min-h-[60px]">Корневидная форма снижает избыточную нагрузку на кортикальную пластину.</p>
+                            
+                            <div class="space-y-1.5 pt-3 border-t border-neutral-100 text-[11px]">
+                                <div class="flex justify-between"><span class="text-slate-400">Материал:</span><span class="font-medium text-neutral-950">Pure Ti (Gr. 4)</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Соединение:</span><span class="font-medium text-neutral-950">Hexagon Cone</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Приживаемость:</span><span class="font-bold text-emerald-600">99.1%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <div class="border-t border-neutral-100 pt-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-[9px] text-slate-400 block uppercase tracking-wider">Цена за ед.</span>
+                                <span class="text-base font-bold text-neutral-950">от 29 000 ₽</span>
+                            </div>
+                            <a href="#contact" class="px-3 py-1.5 bg-brand-900 hover:bg-brand-800 text-white text-[10px] uppercase tracking-wider font-bold rounded transition">Запрос</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="border border-neutral-200 bg-white hover:border-brand-600 transition-colors duration-150 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <div class="h-44 overflow-hidden relative border-b border-neutral-200">
+                            <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=600&q=80" alt="Ankylos C/X" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-neutral-950 text-white text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded">Германия</span>
+                        </div>
+                        <div class="p-5 space-y-4">
+                            <div class="space-y-1">
+                                <h3 class="text-base font-bold text-neutral-950">Ankylos C/X</h3>
+                                <span class="text-[10px] font-semibold text-slate-400 block">Сегмент: Премиум</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed min-h-[60px]">Конусное соединение TissueCare обеспечивает полную герметичность.</p>
+                            
+                            <div class="space-y-1.5 pt-3 border-t border-neutral-100 text-[11px]">
+                                <div class="flex justify-between"><span class="text-slate-400">Материал:</span><span class="font-medium text-neutral-950">Pure Titanium</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Соединение:</span><span class="font-medium text-neutral-950">TissueCare Cone</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Приживаемость:</span><span class="font-bold text-emerald-600">99.3%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <div class="border-t border-neutral-100 pt-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-[9px] text-slate-400 block uppercase tracking-wider">Цена за ед.</span>
+                                <span class="text-base font-bold text-neutral-950">от 44 000 ₽</span>
+                            </div>
+                            <a href="#contact" class="px-3 py-1.5 bg-brand-900 hover:bg-brand-800 text-white text-[10px] uppercase tracking-wider font-bold rounded transition">Запрос</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="border border-neutral-200 bg-white hover:border-brand-600 transition-colors duration-150 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <div class="h-44 overflow-hidden relative border-b border-neutral-200">
+                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80" alt="Straumann SLActive" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-brand-600 text-white text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded">Швейцария</span>
+                        </div>
+                        <div class="p-5 space-y-4">
+                            <div class="space-y-1">
+                                <h3 class="text-base font-bold text-neutral-950">Straumann Active</h3>
+                                <span class="text-[10px] font-semibold text-slate-400 block">Сегмент: Премиум Плюс</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed min-h-[60px]">Гидрофильная поверхность SLActive ускоряет остеоинтеграцию.</p>
+                            
+                            <div class="space-y-1.5 pt-3 border-t border-neutral-100 text-[11px]">
+                                <div class="flex justify-between"><span class="text-slate-400">Материал:</span><span class="font-medium text-neutral-950">Roxolid (Ti-Zr)</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Соединение:</span><span class="font-medium text-neutral-950">CrossFit</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Приживаемость:</span><span class="font-bold text-emerald-600">99.6%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <div class="border-t border-neutral-100 pt-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-[9px] text-slate-400 block uppercase tracking-wider">Цена за ед.</span>
+                                <span class="text-base font-bold text-neutral-950">от 58 000 ₽</span>
+                            </div>
+                            <a href="#contact" class="px-3 py-1.5 bg-brand-900 hover:bg-brand-800 text-white text-[10px] uppercase tracking-wider font-bold rounded transition">Запрос</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="border border-neutral-200 bg-white hover:border-brand-600 transition-colors duration-150 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <div class="h-44 overflow-hidden relative border-b border-neutral-200">
+                            <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=600&q=80" alt="Nobel Parallel" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-brand-600 text-white text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded">Швеция</span>
+                        </div>
+                        <div class="p-5 space-y-4">
+                            <div class="space-y-1">
+                                <h3 class="text-base font-bold text-neutral-950">Nobel Parallel</h3>
+                                <span class="text-[10px] font-semibold text-slate-400 block">Сегмент: Премиум Плюс</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed min-h-[60px]">Параллельные стенки облегчают установку в сложных клинических случаях.</p>
+                            
+                            <div class="space-y-1.5 pt-3 border-t border-neutral-100 text-[11px]">
+                                <div class="flex justify-between"><span class="text-slate-400">Материал:</span><span class="font-medium text-neutral-950">Titanium Gr. 4</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Соединение:</span><span class="font-medium text-neutral-950">Conical Conn.</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Приживаемость:</span><span class="font-bold text-emerald-600">99.5%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <div class="border-t border-neutral-100 pt-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-[9px] text-slate-400 block uppercase tracking-wider">Цена за ед.</span>
+                                <span class="text-base font-bold text-neutral-950">от 65 000 ₽</span>
+                            </div>
+                            <a href="#contact" class="px-3 py-1.5 bg-brand-900 hover:bg-brand-800 text-white text-[10px] uppercase tracking-wider font-bold rounded transition">Запрос</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="border border-neutral-200 bg-white hover:border-brand-600 transition-colors duration-150 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <div class="h-44 overflow-hidden relative border-b border-neutral-200">
+                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=600&q=80" alt="Straumann Pure" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-brand-600 text-white text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded">Швейцария</span>
+                        </div>
+                        <div class="p-5 space-y-4">
+                            <div class="space-y-1">
+                                <h3 class="text-base font-bold text-neutral-950">Straumann Pure</h3>
+                                <span class="text-[10px] font-semibold text-slate-400 block">Сегмент: Цирконий</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed min-h-[60px]">Безметалловый имплант для абсолютной эстетики мягких тканей.</p>
+                            
+                            <div class="space-y-1.5 pt-3 border-t border-neutral-100 text-[11px]">
+                                <div class="flex justify-between"><span class="text-slate-400">Материал:</span><span class="font-medium text-neutral-950">ZrO2 (Цирконий)</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Соединение:</span><span class="font-medium text-neutral-950">Monotype / Solid</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Приживаемость:</span><span class="font-bold text-emerald-600">97.9%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <div class="border-t border-neutral-100 pt-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-[9px] text-slate-400 block uppercase tracking-wider">Цена за ед.</span>
+                                <span class="text-base font-bold text-neutral-950">от 89 000 ₽</span>
+                            </div>
+                            <a href="#contact" class="px-3 py-1.5 bg-brand-900 hover:bg-brand-800 text-white text-[10px] uppercase tracking-wider font-bold rounded transition">Запрос</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 7 -->
+                <div class="border border-neutral-200 bg-white hover:border-brand-600 transition-colors duration-150 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <div class="h-44 overflow-hidden relative border-b border-neutral-200">
+                            <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=600&q=80" alt="Astra Tech EV" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-brand-600 text-white text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded">Швеция</span>
+                        </div>
+                        <div class="p-5 space-y-4">
+                            <div class="space-y-1">
+                                <h3 class="text-base font-bold text-neutral-950">Astra Tech EV</h3>
+                                <span class="text-[10px] font-semibold text-slate-400 block">Сегмент: Премиум</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed min-h-[60px]">Концепция BioManagement сохраняет маргинальный уровень десны.</p>
+                            
+                            <div class="space-y-1.5 pt-3 border-t border-neutral-100 text-[11px]">
+                                <div class="flex justify-between"><span class="text-slate-400">Материал:</span><span class="font-medium text-neutral-950">Pure Ti (Gr. 4)</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Соединение:</span><span class="font-medium text-neutral-950">OsseoSpeed EV</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Приживаемость:</span><span class="font-bold text-emerald-600">99.4%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <div class="border-t border-neutral-100 pt-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-[9px] text-slate-400 block uppercase tracking-wider">Цена за ед.</span>
+                                <span class="text-base font-bold text-neutral-950">от 52 000 ₽</span>
+                            </div>
+                            <a href="#contact" class="px-3 py-1.5 bg-brand-900 hover:bg-brand-800 text-white text-[10px] uppercase tracking-wider font-bold rounded transition">Запрос</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 8 -->
+                <div class="border border-neutral-200 bg-white hover:border-brand-600 transition-colors duration-150 flex flex-col justify-between rounded-lg">
+                    <div>
+                        <div class="h-44 overflow-hidden relative border-b border-neutral-200">
+                            <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=600&q=80" alt="MegaGen AnyOne" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-neutral-950 text-white text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded">Корея</span>
+                        </div>
+                        <div class="p-5 space-y-4">
+                            <div class="space-y-1">
+                                <h3 class="text-base font-bold text-neutral-950">MegaGen AnyOne</h3>
+                                <span class="text-[10px] font-semibold text-slate-400 block">Сегмент: Оптимальный</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed min-h-[60px]">Уникальное покрытие Xpeed с ионами кальция ускоряет регенерацию.</p>
+                            
+                            <div class="space-y-1.5 pt-3 border-t border-neutral-100 text-[11px]">
+                                <div class="flex justify-between"><span class="text-slate-400">Материал:</span><span class="font-medium text-neutral-950">Pure Ti (Gr. 4)</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Соединение:</span><span class="font-medium text-neutral-950">Internal Hex 11°</span></div>
+                                <div class="flex justify-between"><span class="text-slate-400">Приживаемость:</span><span class="font-bold text-emerald-600">99.0%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0">
+                        <div class="border-t border-neutral-100 pt-4 flex items-center justify-between">
+                            <div>
+                                <span class="text-[9px] text-slate-400 block uppercase tracking-wider">Цена за ед.</span>
+                                <span class="text-base font-bold text-neutral-950">от 31 000 ₽</span>
+                            </div>
+                            <a href="#contact" class="px-3 py-1.5 bg-brand-900 hover:bg-brand-800 text-white text-[10px] uppercase tracking-wider font-bold rounded transition">Запрос</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- КРЕАТИВНЫЙ РАЗДЕЛ "О НАС" С НАПРАВЛЕННЫМ ГРАДИЕНТОМ И АКЦЕНТНЫМ ВИДЕО (UI/UX STANDARD) -->
+    <section id="about" class="relative py-28 bg-neutral-950 text-white overflow-hidden border-b border-neutral-800">
+        
+        <!-- Акцентное фоновое motion-видео (Полностью открыто с правой стороны) -->
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="https://drive.google.com/file/d/1fzijzDlIbydmVOjBrcL94zIGZY6NOni1/view?usp=sharing" type="video/mp4">
+        </video>
+
+        <!-- UI/UX Направленный градиент: Безупречный контраст слева для текста, чистая глубина видео справа -->
+        <div class="absolute inset-0 bg-gradient-to-b from-neutral-950 via-neutral-950/90 to-neutral-950 lg:bg-gradient-to-r lg:from-neutral-950 lg:via-neutral-950/85 lg:to-transparent z-10"></div>
+
+        <div class="relative w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32 z-20">
+            
+            <!-- Сетка: Контент сдвинут влево, раскрывая правую половину экрана под видео -->
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Левая сторона с текстом и карточками (Col-span 7) -->
+                <div class="lg:col-span-7 space-y-10">
+                    
+                    <!-- Заголовок и вводный текст -->
+                    <div class="space-y-4 border-b border-white/10 pb-8">
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-400">Экосистема DentImplant</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-white uppercase tracking-tight">Мы создаем технологический стандарт будущего</h2>
+                        <p class="text-sm text-slate-300 leading-relaxed max-w-xl">
+                            DentImplant Corp объединяет фундаментальную науку, роботизацию и хирургическую практику. Мы интегрируем передовые цифровые протоколы, чтобы каждый этап имплантации был полностью контролируемым, безопасным и долговечным.
+                        </p>
+                    </div>
+
+                    <!-- Сетка стеклянных карточек (Glassmorphism) -->
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        
+                        <!-- Карточка 1 -->
+                        <div class="bg-white/5 border border-white/10 backdrop-blur-md p-6 rounded-lg relative overflow-hidden group hover:border-brand-500/50 hover:bg-white/10 transition duration-300">
+                            <div class="space-y-4 relative z-10">
+                                <div class="bg-brand-900/50 border border-brand-500/30 text-brand-400 w-10 h-10 flex items-center justify-center rounded-md">
+                                    <i data-lucide="microscope" class="w-5 h-5"></i>
+                                </div>
+                                <h3 class="text-base font-bold text-white uppercase tracking-wider">R&D Лаборатория</h3>
+                                <p class="text-xs text-slate-400 leading-relaxed">Собственный инжиниринговый центр ежегодно тестирует биосовместимость новых сплавов и разрабатывает точнейшие хирургические шаблоны.</p>
+                            </div>
+                            <div class="pt-4 flex items-center gap-2 text-xs font-bold text-brand-400 border-t border-white/5 mt-4">
+                                <span>99.6% успешных интеграций</span>
+                                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                            </div>
+                        </div>
+
+                        <!-- Карточка 2 -->
+                        <div class="bg-white/5 border border-white/10 backdrop-blur-md p-6 rounded-lg relative overflow-hidden group hover:border-brand-500/50 hover:bg-white/10 transition duration-300">
+                            <div class="space-y-4 relative z-10">
+                                <div class="bg-brand-900/50 border border-brand-500/30 text-brand-400 w-10 h-10 flex items-center justify-center rounded-md">
+                                    <i data-lucide="award" class="w-5 h-5"></i>
+                                </div>
+                                <h3 class="text-base font-bold text-white uppercase tracking-wider">Тройной протокол</h3>
+                                <p class="text-xs text-slate-400 leading-relaxed">Каждая поступающая партия проходит обязательный спектральный анализ состава титана и жесткие стресс-тесты.</p>
+                            </div>
+                            <div class="pt-4 flex items-center gap-2 text-xs font-bold text-brand-400 border-t border-white/5 mt-4">
+                                <span>Соответствие ISO 13485 / FDA</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Статистическая панель (Glassmorphic) -->
+                    <div class="grid grid-cols-3 gap-6 p-6 bg-white/5 border border-white/10 backdrop-blur-md rounded-lg max-w-xl">
+                        <div>
+                            <span class="text-xl sm:text-2xl font-bold text-white">500+</span>
+                            <p class="text-[9px] text-slate-400 uppercase tracking-wider mt-1">Клиник-партнеров</p>
+                        </div>
+                        <div class="w-px h-10 bg-white/10 self-center justify-self-center"></div>
+                        <div>
+                            <span class="text-xl sm:text-2xl font-bold text-white">Пожизненная</span>
+                            <p class="text-[9px] text-slate-400 uppercase tracking-wider mt-1">Гарантия на материалы</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Правая половина экрана остается пустой, раскрывая полный вид на фоновое motion-видео -->
+                <div class="hidden lg:block lg:col-span-5"></div>
+
+            </div>
+
+        </div>
+    </section>
+
+        <!-- ТАБЛИЦА СРАВНЕНИЯ ХАРАКТЕРИСТИК -->
+    <section id="comparison" class="py-20 bg-neutral-50 border-t border-neutral-200">
+        <div class="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32">
+            <div class="max-w-3xl mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Аналитика</span>
+                <h2 class="text-3xl font-extrabold text-neutral-950 uppercase tracking-tight mt-1">Параметры интеграции</h2>
+            </div>
+
+            <!-- Строгая таблица (Corporate-style) -->
+            <div class="overflow-x-auto bg-white border border-neutral-200 rounded-lg">
+                <table class="w-full text-left border-collapse min-w-[700px]">
+                    <thead>
+                        <tr class="bg-neutral-950 text-white text-[11px] uppercase tracking-wider">
+                            <th class="p-4 border-b border-neutral-200">Модель</th>
+                            <th class="p-4 border-b border-neutral-200">Материал</th>
+                            <th class="p-4 border-b border-neutral-200">Класс приживаемости</th>
+                            <th class="p-4 border-b border-neutral-200">Тип резьбы</th>
+                            <th class="p-4 border-b border-neutral-200">Сроки остеоинтеграции</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-neutral-200 text-xs">
+                        <tr class="hover:bg-neutral-50">
+                            <td class="p-4 font-bold text-neutral-950">Straumann Active</td>
+                            <td class="p-4">Roxolid (Ti-Zr)</td>
+                            <td class="p-4 font-bold text-emerald-600">99.6% (Экстремальный)</td>
+                            <td class="p-4">Агрессивная коническая</td>
+                            <td class="p-4">от 3-4 недель</td>
+                        </tr>
+                        <tr class="hover:bg-neutral-50">
+                            <td class="p-4 font-bold text-neutral-950">Nobel Parallel</td>
+                            <td class="p-4">Titanium Gr. 4</td>
+                            <td class="p-4 font-bold text-emerald-600">99.5% (Экстремальный)</td>
+                            <td class="p-4">Параллельная компрессионная</td>
+                            <td class="p-4">от 4-6 недель</td>
+                        </tr>
+                        <tr class="hover:bg-neutral-50">
+                            <td class="p-4 font-bold text-neutral-950">Ankylos C/X</td>
+                            <td class="p-4">Pure Titanium</td>
+                            <td class="p-4 font-bold text-emerald-600">99.3% (Высокий)</td>
+                            <td class="p-4">Прогрессивная конусная</td>
+                            <td class="p-4">от 8 недель</td>
+                        </tr>
+                        <tr class="hover:bg-neutral-50">
+                            <td class="p-4 font-bold text-neutral-950">Dentium SuperLine</td>
+                            <td class="p-4">Titanium Gr. 4</td>
+                            <td class="p-4 font-bold text-emerald-600">99.1% (Высокий)</td>
+                            <td class="p-4">Увеличенная глубина шага</td>
+                            <td class="p-4">от 12 недель</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕРТИФИКАЦИЯ И СТАНДАРТЫ -->
+    <section id="standards" class="py-20 bg-white">
+        <div class="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Регулирование</span>
+                    <h2 class="text-3xl font-extrabold text-neutral-950 uppercase tracking-tight">Лицензированный импорт и верификация</h2>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Все системы имплантации поставляются через официальные каналы дистрибуции. Продукция проходит строгий контроль качества на этапах транспортировки и хранения в соответствии с правилами GDP (Good Distribution Practice).
+                    </p>
+                    
+                    <div class="grid sm:grid-cols-2 gap-6 pt-4">
+                        <div class="border border-neutral-200 p-4 rounded-lg">
+                            <h4 class="font-bold text-sm text-neutral-950 uppercase tracking-tight mb-1">Регистрация FDA</h4>
+                            <p class="text-[11px] text-slate-500">Системы получили высшую оценку безопасности и клинической эффективности.</p>
+                        </div>
+                        <div class="border border-neutral-200 p-4 rounded-lg">
+                            <h4 class="font-bold text-sm text-neutral-950 uppercase tracking-tight mb-1">Паспорта качества</h4>
+                            <p class="text-[11px] text-slate-500">Обязательное сопровождение каждой единицы товара индивидуальным стикером-кодом.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="border border-neutral-200 bg-neutral-50 p-6 rounded-lg space-y-6">
+                    <h3 class="text-lg font-bold text-neutral-950 uppercase tracking-tight">Документы соответствия</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-3 bg-white border border-neutral-200 rounded text-xs">
+                            <span class="font-medium text-neutral-950">Сертификат ISO 13485 (Импланты)</span>
+                            <span class="text-brand-600 font-bold">PDF</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-white border border-neutral-200 rounded text-xs">
+                            <span class="font-medium text-neutral-950">Декларация о соответствии (ЕврАзЭС)</span>
+                            <span class="text-brand-600 font-bold">PDF</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- КРЕАТИВНЫЙ ШИРОКОФОРМАТНЫЙ РАЗДЕЛ "АРХИТЕКТУРА ИМПЛАНТА" -->
+    <section id="product-example" class="py-20 bg-neutral-950 text-white overflow-hidden border-b border-neutral-800">
+        <div class="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32">
+            
+            <!-- Заголовок раздела -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-500">Инженерный Шедевр</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold uppercase tracking-tight">Архитектура дентального импланта</h2>
+                <p class="text-xs sm:text-sm text-slate-400">Наведите на интерактивные точки на 3D-модели, чтобы изучить запатентованные элементы микроинженерии.</p>
+            </div>
+
+            <!-- ГИГАНТСКОЕ ОКНО С MOTION-ВИДЕО -->
+            <div class="relative w-full max-w-7xl mx-auto group mb-12">
+                <div class="absolute -inset-1.5 bg-gradient-to-r from-brand-600 to-teal-500 rounded-xl blur opacity-15 group-hover:opacity-30 transition duration-300"></div>
+                <div class="relative bg-neutral-900 border border-neutral-800 p-2 rounded-xl overflow-hidden">
+                    
+                    <div class="relative h-[350px] sm:h-[450px] md:h-[550px] lg:h-[650px] xl:h-[720px] rounded overflow-hidden">
+                        <!-- Motion-видео (3D макет конструкции) -->
+                        <video autoplay loop muted playsinline class="w-full h-full object-cover">
+                            <source src="https://drive.google.com/file/d/1a9VX5Zlxzh8Lb2uvSM-4B5KQj-1ijaQ1/view?usp=sharing" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-neutral-950/20"></div>
+
+                        <!-- Пульсирующий хотспот 1 -->
+                        <div class="absolute top-[25%] left-[50%] -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col items-center group/spot">
+                            <span class="relative flex h-5 w-5 cursor-pointer">
+                              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                              <span class="relative inline-flex rounded-full h-5 w-5 bg-brand-500"></span>
+                            </span>
+                            <div class="mt-2 bg-neutral-900/95 border border-neutral-700 text-[10px] sm:text-xs uppercase font-bold tracking-wider px-3 py-1.5 rounded shadow-lg backdrop-blur-sm opacity-0 group-hover/spot:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap">
+                                Абатмент из диоксида циркония (ZrO2)
+                            </div>
+                        </div>
+
+                        <!-- Пульсирующий хотспот 2 -->
+                        <div class="absolute top-[52%] left-[45%] z-20 flex flex-col items-center group/spot2">
+                            <span class="relative flex h-5 w-5 cursor-pointer">
+                              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                              <span class="relative inline-flex rounded-full h-5 w-5 bg-teal-500"></span>
+                            </span>
+                            <div class="mt-2 bg-neutral-900/95 border border-neutral-700 text-[10px] sm:text-xs uppercase font-bold tracking-wider px-3 py-1.5 rounded shadow-lg backdrop-blur-sm opacity-0 group-hover/spot2:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap">
+                                Герметичный конус CrossFit (11°)
+                            </div>
+                        </div>
+
+                        <!-- Пульсирующий хотспот 3 -->
+                        <div class="absolute bottom-[25%] left-[52%] z-20 flex flex-col items-center group/spot3">
+                            <span class="relative flex h-5 w-5 cursor-pointer">
+                              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                              <span class="relative inline-flex rounded-full h-5 w-5 bg-emerald-500"></span>
+                            </span>
+                            <div class="mt-2 bg-neutral-900/95 border border-neutral-700 text-[10px] sm:text-xs uppercase font-bold tracking-wider px-3 py-1.5 rounded shadow-lg backdrop-blur-sm opacity-0 group-hover/spot3:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap">
+                                Сверхпористая резьба SLA с ионами кальция
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Горизонтальная инфопанель -->
+            <div class="w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="flex gap-4 items-start p-5 bg-neutral-900 border border-neutral-800 rounded-lg hover:border-brand-600/50 transition">
+                    <div class="text-brand-500 p-2 bg-neutral-950 border border-neutral-800 rounded">
+                        <i data-lucide="layers" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm text-white uppercase tracking-wider">Эстетика диоксида циркония</h4>
+                        <p class="text-[11px] text-slate-400 mt-1">Обеспечивает идеальное светопреломление сквозь ткани десны. Никакого металлического просвечивания у пришеечного края зуба.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 items-start p-5 bg-neutral-900 border border-neutral-800 rounded-lg hover:border-brand-600/50 transition">
+                    <div class="text-brand-500 p-2 bg-neutral-950 border border-neutral-800 rounded">
+                        <i data-lucide="shrink" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm text-white uppercase tracking-wider">Абсолютная герметичность</h4>
+                        <p class="text-[11px] text-slate-400 mt-1">Специальный конус стыковки абатмента с телом импланта CrossFit (11°) блокирует размножение бактерий и исключает микроподвижность.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 items-start p-5 bg-neutral-900 border border-neutral-800 rounded-lg hover:border-brand-600/50 transition">
+                    <div class="text-brand-500 p-2 bg-neutral-950 border border-neutral-800 rounded">
+                        <i data-lucide="activity" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm text-white uppercase tracking-wider">Ускоренная остеоинтеграция</h4>
+                        <p class="text-[11px] text-slate-400 mt-1">Микропоры SLA-структуры обогащены ионами кальция, которые активно притягивают фибрин и клетки крови, ускоряя сцепление с костью.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+    <!-- ОТЗЫВЫ -->
+    <section id="testimonials" class="py-20 bg-neutral-50 border-t border-neutral-200">
+        <div class="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32">
+            <div class="max-w-3xl mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Репутация</span>
+                <h2 class="text-3xl font-extrabold text-neutral-950 uppercase tracking-tight mt-1">Мнения специалистов</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 border border-neutral-200 flex flex-col justify-between rounded-lg">
+                    <p class="text-xs text-slate-600 leading-relaxed mb-6">"Корейские бренды занимают прочное положение в массовом сегменте за счет стабильного конструктива резьбы и умеренной стоимости."</p>
+                    <div class="flex items-center gap-3 border-t border-neutral-100 pt-4">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=150&h=150&q=80" alt="Доктор Петров" class="w-10 h-10 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-neutral-950 text-xs">д.м.н. Петров А.В.</h4>
+                            <span class="text-[10px] text-slate-400 block">Ведущий хирург-ортопед</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 border border-neutral-200 flex flex-col justify-between rounded-lg">
+                    <p class="text-xs text-slate-600 leading-relaxed mb-6">"В сложных клинических протоколах у пациентов с атрофией костной ткани гидрофильная линейка Straumann практически не имеет альтернатив."</p>
+                    <div class="flex items-center gap-3 border-t border-neutral-100 pt-4">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=150&h=150&q=80" alt="Доктор Лебедева" class="w-10 h-10 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-neutral-950 text-xs">к.м.н. Лебедева С.А.</h4>
+                            <span class="text-[10px] text-slate-400 block">Челюстно-лицевой хирург</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 border border-neutral-200 flex flex-col justify-between rounded-lg">
+                    <p class="text-xs text-slate-600 leading-relaxed mb-6">"Решения Nobel Parallel позволяют проводить немедленную нагрузку сразу после удаления, что заметно сокращает реабилитационный период."</p>
+                    <div class="flex items-center gap-3 border-t border-neutral-100 pt-4">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=150&h=150&q=80" alt="Доктор Карпов" class="w-10 h-10 rounded-full object-cover">
+                        <div>
+                            <h4 class="font-bold text-neutral-950 text-xs">Карпов М.Н.</h4>
+                            <span class="text-[10px] text-slate-400 block">Врач высшей категории</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТНАЯ ФОРМА -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32">
+            <div class="bg-neutral-950 text-white rounded-lg overflow-hidden border border-neutral-800">
+                <div class="grid lg:grid-cols-12 items-center p-8 sm:p-12 lg:p-16 gap-12">
+                    <div class="lg:col-span-6 space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Запрос цен и консультации</span>
+                        <h2 class="text-3xl font-extrabold leading-tight uppercase">Свяжитесь с корпоративным отделом</h2>
+                        <p class="text-slate-400 text-sm leading-relaxed">Направьте техническое задание или оставьте контактные данные для первичного подбора оборудования и спецификации под ваши требования.</p>
+                    </div>
+                    <div class="lg:col-span-6 bg-white p-8 text-neutral-950 space-y-4 rounded-md">
+                        <form class="space-y-4" onsubmit="event.preventDefault(); alert('Заявка успешно отправлена.');">
+                            <div>
+                                <label class="block text-[10px] font-bold uppercase text-slate-500 tracking-wider mb-2">Название клиники или Ваше имя</label>
+                                <input type="text" placeholder="ООО Дентал Клиник" required class="w-full px-4 py-2.5 text-xs rounded border border-neutral-200 focus:outline-none focus:ring-1 focus:ring-brand-600">
+                            </div>
+                            <div>
+                                <label class="block text-[10px] font-bold uppercase text-slate-500 tracking-wider mb-2">Телефон / Email</label>
+                                <input type="text" placeholder="info@clinic.ru" required class="w-full px-4 py-2.5 text-xs rounded border border-neutral-200 focus:outline-none focus:ring-1 focus:ring-brand-600">
+                            </div>
+                            <button type="submit" class="w-full bg-brand-900 hover:bg-brand-800 text-white font-bold py-3 text-xs uppercase tracking-wider rounded transition">
+                                Отправить официальный запрос
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="bg-neutral-950 text-slate-500 py-12 border-t border-neutral-900 text-xs">
+        <div class="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 2xl:px-32">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2 text-white">
+                        <div class="bg-brand-600 text-white p-1 rounded">
+                            <i data-lucide="building-2" class="w-4 h-4"></i>
+                        </div>
+                        <span class="text-base font-bold tracking-wider uppercase">DentImplant Corp</span>
+                    </div>
+                    <p class="text-slate-500 leading-relaxed">Официальные комплексные решения в области поставок дентальной продукции.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider">Контакты в РФ</h4>
+                    <p class="leading-relaxed">Телефон: 8 (800) 555-35-35<br>Почта: corporate@dentimplant.ru<br>Адрес: г. Москва, ул. Ленина, д. 45</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider">Системы</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#catalog" class="hover:text-white transition">Швейцарский сегмент</a></li>
+                        <li><a href="#catalog" class="hover:text-white transition">Южнокорейские решения</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase tracking-wider">Юридическая информация</h4>
+                    <p class="leading-relaxed">Лицензия № ЛО-77-01-020304 от 12.04.2024 г. Продукция имеет медицинские сертификаты. Имеются противопоказания, проконсультируйтесь со специалистом.</p>
+                </div>
+            </div>
+            <div class="border-t border-neutral-900 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-slate-600">
+                <p>&copy; 2026 DentImplant Corp. Все права защищены.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-white transition">Политика обработки данных</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипт инициализации иконок -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
